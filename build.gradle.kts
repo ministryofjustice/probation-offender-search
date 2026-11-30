@@ -18,7 +18,7 @@ dependencies {
   implementation("io.jsonwebtoken:jjwt-jackson:0.13.0")
   implementation("org.opensearch.client:spring-data-opensearch-starter:3.1.5") {
     constraints {
-      implementation("com.github.luben:zstd-jni:1.5.7-29") {
+      implementation("com.github.luben:zstd-jni:1.6.0-1") {
         because("Fix CVE-2026-87795, CVE-2026-87823, CVE-2026-87824, CVE-2026-87825, CVE-2026-87877, CVE-2026-90560 and CVE-2026-90852")
       }
     }
@@ -31,7 +31,7 @@ dependencies {
     }
   }
   implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
-  implementation("io.sentry:sentry-spring-boot-4:8.65.1")
+  implementation("io.sentry:sentry-spring-boot-4:8.66.0")
   implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
   implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.6.0")
   implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
