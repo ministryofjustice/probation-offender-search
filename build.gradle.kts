@@ -16,7 +16,7 @@ dependencies {
   implementation("org.springframework.data:spring-data-jpa")
   implementation("io.jsonwebtoken:jjwt-impl:0.13.0")
   implementation("io.jsonwebtoken:jjwt-jackson:0.13.0")
-  implementation("org.opensearch.client:spring-data-opensearch-starter:3.1.5") {
+  implementation("org.opensearch.client:spring-data-opensearch-starter:3.2.0") {
     constraints {
       implementation("com.github.luben:zstd-jni:1.6.0-1") {
         because("Fix CVE-2026-87795, CVE-2026-87823, CVE-2026-87824, CVE-2026-87825, CVE-2026-87877, CVE-2026-90560 and CVE-2026-90852")
