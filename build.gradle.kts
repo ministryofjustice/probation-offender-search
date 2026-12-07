@@ -14,8 +14,6 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-webflux")
   implementation("org.springframework.boot:spring-boot-starter-reactor-netty")
   implementation("org.springframework.data:spring-data-jpa")
-  implementation("io.jsonwebtoken:jjwt-impl:0.13.0")
-  implementation("io.jsonwebtoken:jjwt-jackson:0.13.0")
   implementation("org.opensearch.client:spring-data-opensearch-starter:3.2.0") {
     constraints {
       implementation("com.github.luben:zstd-jni:1.6.0-1") {
@@ -41,6 +39,8 @@ dependencies {
     exclude("org.apache.httpcomponents", "httpclient")
   }
 
+  testImplementation("io.jsonwebtoken:jjwt-impl:0.13.0")
+  testImplementation("io.jsonwebtoken:jjwt-jackson:0.13.0")
   testImplementation("org.springframework.security:spring-security-test")
   testImplementation("org.junit.vintage:junit-vintage-engine")
   testImplementation("org.wiremock:wiremock-standalone:3.13.2")
