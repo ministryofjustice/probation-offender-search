@@ -47,7 +47,7 @@ dependencies {
   testImplementation("net.javacrumbs.json-unit:json-unit-assertj:6.4.1")
   testImplementation("org.awaitility:awaitility-kotlin")
   testImplementation("io.rest-assured:json-path:6.3.0")
-  testImplementation("io.rest-assured:xml-path:6.3.0")
+  testImplementation("io.rest-assured:xml-path:7.0.0")
   testImplementation("io.rest-assured:spring-mock-mvc:6.3.0")
   testImplementation("io.swagger.parser.v3:swagger-parser-v3:2.1.49")
   testImplementation("org.opensearch:opensearch-testcontainers:4.1.1")
