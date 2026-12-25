@@ -21,7 +21,7 @@ dependencies {
       }
     }
   }
-  implementation("org.opensearch.client:opensearch-java:3.11.0") {
+  implementation("org.opensearch.client:opensearch-java:3.11.1") {
     constraints {
       implementation("org.eclipse.parsson:parsson:1.1.9") {
         because("Fix CVE-2026-9563 found in 1.1.7")
