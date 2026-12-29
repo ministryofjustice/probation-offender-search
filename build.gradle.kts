@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.6"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.7"
   kotlin("plugin.spring") version "2.5.0"
 }
 
